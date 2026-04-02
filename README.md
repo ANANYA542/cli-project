@@ -51,3 +51,6 @@ python scripts/run_agent.py --channel general --prompt "Are there any exams ment
 ## Architecture
 
 See `docs/ARCHITECTURE.md` for a detailed breakdown of the ReAct graph, state management, and tool integration.
+
+## Troubleshooting
+If you see an SSL error, ensure `certifi` is installed and up to date.
