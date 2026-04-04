@@ -3,3 +3,8 @@ run:
 
 test:
 	pytest tests/
+
+
+install:
+	pip install -r requirements.txt
+
