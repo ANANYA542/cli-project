@@ -39,3 +39,9 @@ def is_actionable_message(text: str) -> bool:
 def filter_messages(messages: list[dict]) -> list[dict]:
     """Filter a list of messages to keep only potentially actionable ones."""
     return [msg for msg in messages if is_actionable_message(msg.get("text", ""))]
+
+
+    # Additional generic responses to ignore
+    if text_lower in {"brb", "ttyl", "np", "yw", "omw"}:
+        return False
+
