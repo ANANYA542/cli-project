@@ -23,3 +23,10 @@ def sanitize_input(text: str) -> str:
         return ""
     # Remove control characters
     return re.sub(r'[\x00-\x1F\x7F]', '', text)
+
+
+def validate_email_format(email: str) -> bool:
+    """Validate email format structure."""
+    if not email: return False
+    return '@' in email and '.' in email.split('@')[-1]
+
