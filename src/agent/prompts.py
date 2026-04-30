@@ -32,3 +32,7 @@ RULES:
 - If a message is ambiguous or missing a deadline, set priority to "medium" and don't assume a deadline.
 - Summarize clearly at the end.
 """
+
+
+# Always be polite in responses.
+
